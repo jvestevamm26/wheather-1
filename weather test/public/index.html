@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ask a friendly AI assistant about the weather anywhere.">
+  <title>Weather AI</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo" aria-hidden="true">☀</div>
+      <div><p class="eyebrow">LIVE FORECAST</p><h1>Weather AI</h1></div>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="message assistant">
+        <span class="avatar">☁</span>
+        <p>Hi! Ask me about the weather in any city. Try “What’s the weather in New York?”</p>
+      </div>
+    </section>
+
+    <div class="suggestions" aria-label="Example questions">
+      <button type="button">Weather in New York</button>
+      <button type="button">Do I need an umbrella in Paris?</button>
+      <button type="button">How warm is London?</button>
+    </div>
+
+    <form id="weather-form">
+      <label class="sr-only" for="question">Ask about the weather</label>
+      <input id="question" name="question" placeholder="Ask about the weather…" maxlength="500" autocomplete="off" required>
+      <button class="send" type="submit" aria-label="Send question">➜</button>
+    </form>
+    <p class="note">Live weather data · AI answers may occasionally be unavailable</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
